@@ -11,7 +11,7 @@ tags: [excalidraw]
 
 ## Text Elements
 ## Embedded Files
-362a840bf7840ab1d15255411e7a53cab10da724: [[Pasted Image 20260108200438_667.png]]
+362a840bf7840ab1d15255411e7a53cab10da724: [[recta_numerica.png]]
 
 %%
 ## Drawing
